@@ -1,0 +1,20 @@
+{
+  "rdbms": {
+    "POSTGRESQL": {
+      "databaseName": "${POSTGRES_DATABASE}",
+      "pluginId": "POSTGRESQL",
+      "hostname": "${POSTGRES_HOST}",
+      "port": "${POSTGRES_PORT}",
+      "username": "${POSTGRES_USER}",
+      "password": "${POSTGRES_PASSWORD}",
+      "pluginName": "PostgreSQL",
+      "attributes": {
+        "SUPPORTS_BOOLEAN_DATA_TYPE": "Y",
+        "QUOTE_ALL_FIELDS": "N",
+        "FORCE_IDENTIFIERS_TO_LOWERCASE": "N",
+        "PREFERRED_SCHEMA_NAME": ""
+      }
+    }
+  },
+  "name": "postgres"
+}
