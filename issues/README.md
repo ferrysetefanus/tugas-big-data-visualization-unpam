@@ -62,7 +62,7 @@ Backlog eksekusi untuk agent AI. Satu issue = satu sesi kerja.
 | ID | Judul | Phase | Depends | Status | GitHub |
 |---|---|---|---|---|---|
 | [001](001-bootstrap-repo.md) | Repo bootstrap & git | 0 | — | DONE | [#20](https://github.com/ferrysetefanus/tugas-big-data-visualization-unpam/issues/20) |
-| [002](002-docker-compose-core.md) | Docker Compose core | 0 | 001 | TODO | [#21](https://github.com/ferrysetefanus/tugas-big-data-visualization-unpam/issues/21) |
+| [002](002-docker-compose-core.md) | Docker Compose core | 0 | 001 | DONE | [#21](https://github.com/ferrysetefanus/tugas-big-data-visualization-unpam/issues/21) |
 | [003](003-hop-project-runtime.md) | Hop project runtime & permission gate | 0 | 002 | TODO | [#22](https://github.com/ferrysetefanus/tugas-big-data-visualization-unpam/issues/22) |
 | [004](004-profiling-data-dictionary.md) | Profiling & data dictionary | 1 | 003 | TODO | [#23](https://github.com/ferrysetefanus/tugas-big-data-visualization-unpam/issues/23) |
 | [005](005-ddl-schemas.md) | DDL `stg` + `dwh` | 1 | 004 | TODO | [#24](https://github.com/ferrysetefanus/tugas-big-data-visualization-unpam/issues/24) |

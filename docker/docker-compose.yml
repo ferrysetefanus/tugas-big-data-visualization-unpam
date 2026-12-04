@@ -13,6 +13,9 @@ x-superset-common: &superset-common
     DATABASE_DB: ${POSTGRES_DB}
     DATABASE_USER: ${POSTGRES_USER}
     DATABASE_PASSWORD: ${POSTGRES_PASSWORD}
+    # Superset 6.1.0 default-nya SQLite; paksa metadata ke PostgreSQL agar
+    # superset-init dan superset berbagi database yang sama.
+    SUPERSET__SQLALCHEMY_DATABASE_URI: "postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}"
     REDIS_HOST: redis
     REDIS_PORT: "6379"
 
@@ -81,6 +84,7 @@ services:
       DATABASE_DB: ${POSTGRES_DB}
       DATABASE_USER: ${POSTGRES_USER}
       DATABASE_PASSWORD: ${POSTGRES_PASSWORD}
+      SUPERSET__SQLALCHEMY_DATABASE_URI: "postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}"
       REDIS_HOST: redis
       REDIS_PORT: "6379"
       SUPERSET_ADMIN_USERNAME: ${SUPERSET_ADMIN_USERNAME}

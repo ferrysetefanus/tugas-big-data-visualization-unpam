@@ -13,7 +13,9 @@ psql -v ON_ERROR_STOP=1 \
   -c "CREATE DATABASE ${DWH_DB} OWNER ${DWH_USER};"
 
 # Schema dibuat sebagai role DWH agar tabel di dalamnya dimiliki user yang benar.
-PGPASSWORD="${DWH_PASSWORD}" psql -h 127.0.0.1 \
+# Saat init, server sementara hanya listen di Unix socket (bukan 127.0.0.1),
+# jadi koneksi harus lewat socket lokal.
+PGPASSWORD="${DWH_PASSWORD}" psql \
   --username "$DWH_USER" \
   --dbname "$DWH_DB" \
   -v ON_ERROR_STOP=1 \
