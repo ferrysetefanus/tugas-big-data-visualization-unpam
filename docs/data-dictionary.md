@@ -15,7 +15,7 @@
 | Country | text | `country` | hanya United States |
 | City | text | `city` | 531 |
 | State | text | `state` | 49 |
-| Postal Code | int | `postal_code` text | 631 nilai unik; 632 kombinasi geo |
+| Postal Code | int | `postal_code` text | 631 nilai unik; 632 kombinasi geo; 449 baris 4 digit karena sumber integer (leading zero tidak tersedia) |
 | Region | text | `region` | South/West/Central/East |
 | Product ID | text | `product_id` | 1.862 unik, 32 punya 2 nama |
 | Category | text | `category` | 3 nilai |
@@ -181,4 +181,5 @@ Grain category. Kolom: `category`, `total_orders`, `returned_orders`, `return_ra
 | 11 (city,state) dengan postal ganda | key geo = `(city,state,postal_code)` |
 | Customer dengan >1 segmen | segmen pada order terakhir |
 | Return tanpa tanggal | ambil `order_date` dari `Orders` |
+| Postal Code 4 digit (449 baris) | simpan text apa adanya; leading zero tidak dapat direkonstruksi |
 | Ship Date < Order Date | tolak (DQ-13) |
