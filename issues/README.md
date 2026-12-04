@@ -8,6 +8,7 @@ Backlog eksekusi untuk agent AI. Satu issue = satu sesi kerja.
 > Seluruh issue 001–019 sudah dipublikasikan ke GitHub. Setiap issue GitHub memuat
 > konteks, file, acceptance criteria, verification, dan kontrak eksekusi agent.
 > Nomor GitHub **tidak sama** dengan ID lokal; gunakan kolom **GitHub** pada index.
+> Issue #1–#19 adalah publikasi lama yang sudah ditutup sebagai duplikat; issue aktif ada di #20–#38.
 
 ## Status
 
