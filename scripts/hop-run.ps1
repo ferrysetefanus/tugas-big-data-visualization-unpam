@@ -21,6 +21,7 @@ try {
     docker compose --env-file $envFile -f $composeFile --profile etl run --rm `
         -e "HOP_FILE_PATH=/files/$File" `
         -e "HOP_RUN_CONFIG=$RunConfig" `
+        -e "HOP_IMPORT_ENVIRONMENT_VARIABLES=Y" `
         hop
     if ($LASTEXITCODE -ne 0) {
         throw "hop-run gagal dengan exit code $LASTEXITCODE"
